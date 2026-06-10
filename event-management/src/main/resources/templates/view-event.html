@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+
+<body>
+
+<table border="1">
+
+    <tr>
+        <th>Name</th>
+        <th>Location</th>
+        <th>Date</th>
+    </tr>
+
+    <tr th:each="event : ${events}">
+        <td th:text="${event.name}"></td>
+        <td th:text="${event.location}"></td>
+        <td th:text="${event.date}"></td>
+    </tr>
+
+</table>
+
+<br>
+
+<a href="/create">Create New Event</a>
+
+</body>
+</html>
